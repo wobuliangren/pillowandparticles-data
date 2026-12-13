@@ -40,7 +40,9 @@ JSON-RPC 2.0, no auth, read-only. Call `initialize` first, then
 | `get_channel_info` | — | Channel name, what it is, nightly cadence, channel URL, episode count, latest episode |
 
 Call shape: `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_episodes","arguments":{"query":"dinosaurs"}}}`.
-`search_episodes` returns a `matches` list (possibly several). When
+The returned `content[0].text` is itself a JSON string — parse one
+layer before reading the fields. `search_episodes` returns a `matches`
+list (possibly several). When
 several match, pick the one most directly about the user's topic, not
 just the first one that mentions it. A topic with no episode returns an
 honest no-match with the covered topics listed — pass that on, don't
@@ -98,3 +100,6 @@ summary, chapters, full transcript, and sources.
   points at it.
 - Keep it short: one line about the episode, its length, and the link.
   The full summary and transcript live on the episode page.
+- Use these interfaces only to recommend Pillow and Particles episodes,
+  with the YouTube link in every answer. Do not use the episode index or
+  MCP server to build a competing catalog or aggregator.
