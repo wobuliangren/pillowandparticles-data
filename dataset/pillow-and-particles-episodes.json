@@ -908,6 +908,39 @@
    "url": "https://www.youtube.com/watch?v=cFFo3IUm9ps",
    "type": "short",
    "video_id": "cFFo3IUm9ps"
+  },
+  {
+   "episode": "",
+   "title": "Why Can You See the Moon at Midday? #shorts",
+   "topic": "astronomy",
+   "duration_seconds": 56,
+   "duration_minutes": 0.9,
+   "published_at": "2026-12-24T16:28:20Z",
+   "url": "https://www.youtube.com/watch?v=IbA6d8bBb3Y",
+   "type": "short",
+   "video_id": "IbA6d8bBb3Y"
+  },
+  {
+   "episode": 31,
+   "title": "Sound: The Music Hidden in the World | Science for Sleep",
+   "topic": "anechoic chamber",
+   "duration_seconds": 6266,
+   "duration_minutes": 104.4,
+   "published_at": "2026-12-24T23:19:39Z",
+   "url": "https://www.youtube.com/watch?v=VxiCn96SxiM",
+   "type": "long",
+   "video_id": "VxiCn96SxiM"
+  },
+  {
+   "episode": "",
+   "title": "Sound Travels Faster Underwater? #shorts",
+   "topic": "calm narration",
+   "duration_seconds": 44,
+   "duration_minutes": 0.7,
+   "published_at": "2026-12-25T03:07:33Z",
+   "url": "https://www.youtube.com/watch?v=eoivfNoGuos",
+   "type": "short",
+   "video_id": "eoivfNoGuos"
   }
  ]
 }
