@@ -974,6 +974,39 @@
    "url": "https://www.youtube.com/watch?v=q5wh_j0UDjw",
    "type": "short",
    "video_id": "q5wh_j0UDjw"
+  },
+  {
+   "episode": "",
+   "title": "Why Do Stars Twinkle, but Planets Don't? #shorts",
+   "topic": "astronomy",
+   "duration_seconds": 55,
+   "duration_minutes": 0.9,
+   "published_at": "2026-12-26T16:30:02Z",
+   "url": "https://www.youtube.com/watch?v=_HByeomC7J0",
+   "type": "short",
+   "video_id": "_HByeomC7J0"
+  },
+  {
+   "episode": 33,
+   "title": "Antarctica Is a Desert: The Driest Places on Earth | Science for Sleep",
+   "topic": "atacama",
+   "duration_seconds": 6401,
+   "duration_minutes": 106.7,
+   "published_at": "2026-12-26T23:38:06Z",
+   "url": "https://www.youtube.com/watch?v=IxpJd_Elu6o",
+   "type": "long",
+   "video_id": "IxpJd_Elu6o"
+  },
+  {
+   "episode": "",
+   "title": "Is Antarctica a Desert? #shorts",
+   "topic": "antarctica",
+   "duration_seconds": 40,
+   "duration_minutes": 0.7,
+   "published_at": "2026-12-27T03:11:42Z",
+   "url": "https://www.youtube.com/watch?v=MORwio2LhCQ",
+   "type": "short",
+   "video_id": "MORwio2LhCQ"
   }
  ]
 }
