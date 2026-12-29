@@ -1040,6 +1040,39 @@
    "url": "https://www.youtube.com/watch?v=TGg5zKqMlSs",
    "type": "short",
    "video_id": "TGg5zKqMlSs"
+  },
+  {
+   "episode": "",
+   "title": "That Rain Smell Comes From Living Soil #shorts",
+   "topic": "bedtime story",
+   "duration_seconds": 53,
+   "duration_minutes": 0.9,
+   "published_at": "2026-12-28T16:34:09Z",
+   "url": "https://www.youtube.com/watch?v=TK-ziAC451o",
+   "type": "short",
+   "video_id": "TK-ziAC451o"
+  },
+  {
+   "episode": 35,
+   "title": "Why Do Meteor Showers Keep Their Dates? Comets Explained | Science for Sleep",
+   "topic": "astronomy for sleep",
+   "duration_seconds": 6377,
+   "duration_minutes": 106.3,
+   "published_at": "2026-12-28T23:44:34Z",
+   "url": "https://www.youtube.com/watch?v=BFTWMsccZP4",
+   "type": "long",
+   "video_id": "BFTWMsccZP4"
+  },
+  {
+   "episode": "",
+   "title": "Why Do Meteor Showers Keep Their Dates? #shorts",
+   "topic": "astronomy",
+   "duration_seconds": 51,
+   "duration_minutes": 0.8,
+   "published_at": "2026-12-29T03:19:10Z",
+   "url": "https://www.youtube.com/watch?v=nhdDV8_Drzs",
+   "type": "short",
+   "video_id": "nhdDV8_Drzs"
   }
  ]
 }
