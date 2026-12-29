@@ -3,8 +3,8 @@
 Long, calm science narrations made to fall asleep to — one question about the natural world per episode, told slowly.
 
 - Channel: [Pillow and Particles](https://www.youtube.com/channel/UCvt_0vXxX4zV94lyEbBGZ1A)
-- Contents: every public video on the channel — 93 rows
-  (35 long episodes, 58 Shorts), latest published 2026-12-28.
+- Contents: every public video on the channel — 96 rows
+  (36 long episodes, 60 Shorts), latest published 2026-12-29.
 - Files: `pillow-and-particles-episodes.csv` and `pillow-and-particles-episodes.json` (same rows).
 - Fields: episode number (long-form sequence in publish order; Shorts
   and compilations unnumbered), title, topic,
