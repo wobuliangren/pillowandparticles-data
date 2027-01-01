@@ -1128,6 +1128,39 @@
    "url": "https://www.youtube.com/watch?v=2GeqJuseZb8",
    "type": "short",
    "video_id": "2GeqJuseZb8"
+  },
+  {
+   "episode": "",
+   "title": "Why Do Deep-Sea Animals Glow? #shorts",
+   "topic": "bedtime story",
+   "duration_seconds": 54,
+   "duration_minutes": 0.9,
+   "published_at": "2026-12-31T16:37:30Z",
+   "url": "https://www.youtube.com/watch?v=4svxJebpskI",
+   "type": "short",
+   "video_id": "4svxJebpskI"
+  },
+  {
+   "episode": 38,
+   "title": "Whales: How the Largest Animal Learned to Sing | Gentle Science for Sleep",
+   "topic": "baleen whale",
+   "duration_seconds": 6207,
+   "duration_minutes": 103.5,
+   "published_at": "2026-12-31T23:42:03Z",
+   "url": "https://www.youtube.com/watch?v=4mSJYdbDyo8",
+   "type": "long",
+   "video_id": "4mSJYdbDyo8"
+  },
+  {
+   "episode": "",
+   "title": "How the Largest Animal Learned to Sing #shorts",
+   "topic": "bedtime",
+   "duration_seconds": 52,
+   "duration_minutes": 0.9,
+   "published_at": "2027-01-01T03:28:04Z",
+   "url": "https://www.youtube.com/watch?v=mt3BsaVP7QI",
+   "type": "short",
+   "video_id": "mt3BsaVP7QI"
   }
  ]
 }
